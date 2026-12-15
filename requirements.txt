@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+python-docx
+tiktoken
+python-dotenv
+openai
+rank-bm25
+pymorphy3
+jupyter
+matplotlib

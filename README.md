@@ -82,5 +82,3 @@
 ## Стек
 
 Python, FastAPI, DeepSeek V4.1 Flash через OpenRouter, Claude Haiku 5.5, Sonnet 5.5 и Opus 5.5, GPT-5.4, `text-embedding-3-small`, rank_bm25, PostgreSQL, Docker, pandas, SciPy, matplotlib, Jupyter.
-
-Код и база подготовлены вместе с Claude Code. Постановка, правила магазина, экспертные ответы и решения по спорным случаям — за автором.
